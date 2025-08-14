@@ -1,0 +1,28 @@
+
+# ====== config.py (PATCH: Always-trade mode) ======
+API_KEY = "PKXB8N50RX1YLX2N39AE"
+API_SECRET = "3IGZrOtdWnuOCNGOVAYfGTCaccZh7h0tPDmNvFHq"
+
+UNIVERSE_MODE = "AUTO"
+UNIVERSE_FILE = "symbols_all.txt"
+
+SCAN_BATCH_SIZE = 1000
+BASE_SCAN_INTERVAL_SECONDS = 2
+MAX_SCAN_INTERVAL_SECONDS = 10
+TAKE_PER_SCAN = 5
+FORCE_BUY_ON_FIRST_PASS = True
+
+# Ignored in patched qualifies(), but kept for compatibility
+MIN_PCT_UP_FROM_PREV_CLOSE = -100.0
+
+DOLLARS_PER_TRADE = 75
+MAX_OPEN_POSITIONS = 15
+
+USE_EXTENDED_HOURS = True
+LIMIT_SLIPPAGE_BPS = 15
+
+TRAIL_PERCENT = 3.0
+TIME_EXIT_MINUTES = 7
+
+BROKER_BASE_URL = "https://paper-api.alpaca.markets"
+DATA_BASE_URL = "https://data.alpaca.markets"
